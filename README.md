@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://medya.dev/kubecon-2026-award-group.webp" alt="Group receiving the 2026 Kubernetes Contributor Award at KubeCon" width="50%">
+  <a href="https://medya.dev/achievements/#award-kubernetes-contributor-award-2026"><img src="https://medya.dev/kubecon-2026-award-group.webp" alt="Group receiving the 2026 Kubernetes Contributor Award at KubeCon" width="50%"></a>
   <br>
   <sub>Recipient of <a href="https://medya.dev/achievements/#award-kubernetes-contributor-award-2026">Kubernetes Contributor award</a> of 2026.</sub>
 </p>
@@ -13,15 +13,19 @@
 
 
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Buildroot](https://img.shields.io/badge/Buildroot-6D9E3F?style=flat-square)
-![CRI](https://img.shields.io/badge/CRI-326CE5?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Buildroot-6D9E3F?style=flat-square" alt="Buildroot">
+  <img src="https://img.shields.io/badge/CRI-326CE5?style=flat-square" alt="CRI">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+</p>
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=medyagh&include_all_commits=true&theme=light_github)](https://github-stats-extended.vercel.app/api?username=medyagh&include_all_commits=true&theme=light_github)
+<p align="center">
+  <a href="https://github-stats-extended.vercel.app/api?username=medyagh&include_all_commits=true&theme=light_github"><img src="https://github-stats-extended.vercel.app/api?username=medyagh&include_all_commits=true&theme=light_github" alt="GitHub Stats"></a>
+</p>
