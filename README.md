@@ -1,16 +1,27 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://medya.dev/kubecon-2026-award-group.webp" alt="Group receiving the 2026 Kubernetes Contributor Award at KubeCon" width="50%">
+  <br>
+  <sub>Recipient of <a href="https://medya.dev/achievements/#award-kubernetes-contributor-award-2026">Kubernetes Contributor award</a> of 2026.</sub>
+</p>
 
-<!--
-**medyagh/medyagh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+- 10 years contributing to CNCF projects, with [7,500 contributions across 36 projects](https://medya.dev/achievements/#award-cncf-contributor-card). 7 Years leading and maintaining minikube.
+- Author/maintainer of multiple popular [open-source projects](https://medya.dev/projects/)
+- [Top 4 contributor](https://medya.dev/achievements/#award-kubernetes-top-contributor-2025) to Kubernetes in 2025, with ~9 years at Google in technical lead and managerial roles.
+- Speaker at 13+ international [conferences](https://medya.dev/talks/) and recipient of Google and open-source [awards](https://medya.dev/achievements/)
+- Check out projects/blog posts at [awards](https://medya.dev/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Buildroot](https://img.shields.io/badge/Buildroot-6D9E3F?style=flat-square)
+![CRI](https://img.shields.io/badge/CRI-326CE5?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=medyagh&include_all_commits=true&theme=light_github)](https://github-stats-extended.vercel.app/api?username=medyagh&include_all_commits=true&theme=light_github)
