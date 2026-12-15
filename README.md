@@ -55,7 +55,6 @@
 <p align="center">
   <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img src="https://streak-stats.demolab.com/?user=medyagh&amp;card_width=450" alt="GitHub contribution streak" width="25%"></a>
   <a href="https://github-stats-extended.vercel.app/api?username=medyagh&include_all_commits=true&theme=light_github"><img src="https://github-stats-extended.vercel.app/api?username=medyagh&include_all_commits=true&theme=light_github" alt="GitHub Stats" width="25%"></a>
-  <a href="https://contribcard.cncf.io/medyagh"><img src="assets/cncf-stats.svg" alt="CNCF contribution stats" width="20%"></a>
-  <a href="https://medya.dev/kubernetes-contributors-leaderboard.png"><img src="https://medya.dev/kubernetes-contributors-leaderboard.png" alt="Kubernetes contributors leaderboard showing Medya in fourth place" width="15%"></a>
+  <a href="https://contribcard.cncf.io/medyagh"><img src="assets/cncf-stats.svg" alt="CNCF contribution stats" width="25%"></a>
 </p>
 
