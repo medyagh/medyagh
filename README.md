@@ -9,7 +9,7 @@
 - Author/maintainer of multiple popular [open-source projects](https://medya.dev/projects/)
 - [Top 4 contributor](https://medya.dev/achievements/#award-kubernetes-top-contributor-2025) to Kubernetes in 2025, with ~9 years at Google in technical lead and managerial roles.
 - Speaker at 13+ international [conferences](https://medya.dev/talks/) and recipient of Google and open-source [awards](https://medya.dev/achievements/)
-- Check out [https://medya.dev](https://medya.dev/) for all my projects/blog posts and a way to contact me.
+- Check out [medya.dev](https://medya.dev/) for all my projects/blog posts and a way to contact me.
 
 
 
