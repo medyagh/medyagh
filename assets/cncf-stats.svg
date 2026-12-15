@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="195" viewBox="0 0 450 195" role="img" aria-labelledby="title description">
+  <title id="title">CNCF Contributions</title>
+  <desc id="description">7,522 contributions: 5,481 commits, 942 pull requests, 1,099 issues</desc>
+  <rect x="0.5" y="0.5" width="449" height="194" rx="4.5" fill="#fff" stroke="#e4e2e2"/>
+  <g font-family="Verdana, sans-serif">
+    <text x="25" y="35" fill="#2f80ed" font-size="18" font-weight="700">CNCF Contributions</text>
+    <g fill="#333" font-size="14">
+      <text x="25" y="72">Total Contributions:</text><text x="260" y="72" font-weight="700">7,522</text>
+      <text x="25" y="102">Commits:</text><text x="260" y="102" font-weight="700">5,481</text>
+      <text x="25" y="132">Pull Requests:</text><text x="260" y="132" font-weight="700">942</text>
+      <text x="25" y="162">Issues:</text><text x="260" y="162" font-weight="700">1,099</text>
+    </g>
+  </g>
+</svg>
