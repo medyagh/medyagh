@@ -9,7 +9,7 @@
 - Author/maintainer of multiple popular [open-source projects](https://medya.dev/projects/)
 - [Top 4 contributor](https://medya.dev/achievements/#award-kubernetes-top-contributor-2025) to Kubernetes in 2025, with ~9 years at Google in technical lead and managerial roles.
 - Speaker at 13+ international [conferences](https://medya.dev/talks/) and recipient of Google and open-source [awards](https://medya.dev/achievements/)
-- Check out projects/blog posts at [medya.dev](https://medya.dev/)
+- Check out [https://medya.dev](https://medya.dev/) for all my projects/blog posts and a way to contact me.
 
 
 
@@ -27,7 +27,7 @@
 - [Behind minikube's Emojis 🚜 🐳 🚀](<https://medya.dev/blog/thanksgiving-behind-minikube-emojis/>) — November 26, 2026
 <!-- BLOG:END -->
 
-## GitHub Stats
+## GitHub Badges/Stats
 
 <p align="center">
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
