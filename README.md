@@ -13,6 +13,22 @@
 
 
 
+
+
+## Most Recent Conference Talk
+
+<!-- TALKS:START -->
+- [10 Years of Minikube and the Future of Millions of Users](<https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/schedule/?id=1289720>) — KubeCon NA 2026
+<!-- TALKS:END -->
+
+## Most Recent Blog Post
+
+<!-- BLOG:START -->
+- [Behind minikube's Emojis 🚜 🐳 🚀](<https://medya.dev/blog/thanksgiving-behind-minikube-emojis/>) — November 26, 2026
+<!-- BLOG:END -->
+
+## GitHub Stats
+
 <p align="center">
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
@@ -24,8 +40,8 @@
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img src="https://streak-stats.demolab.com/?user=medyagh&amp;card_width=450" alt="GitHub contribution streak" width="25%"></a>
+  <a href="https://github-stats-extended.vercel.app/api?username=medyagh&include_all_commits=true&theme=light_github"><img src="https://github-stats-extended.vercel.app/api?username=medyagh&include_all_commits=true&theme=light_github" alt="GitHub Stats" width="25%"></a>
 </p>
 
-<p align="center">
-  <a href="https://github-stats-extended.vercel.app/api?username=medyagh&include_all_commits=true&theme=light_github"><img src="https://github-stats-extended.vercel.app/api?username=medyagh&include_all_commits=true&theme=light_github" alt="GitHub Stats"></a>
-</p>
