@@ -5,7 +5,8 @@
 </p>
 
 
-- 10 years contributing to CNCF projects, with [7,500 contributions across 36 projects](https://medya.dev/achievements/#award-cncf-contributor-card). 7 Years leading and maintaining minikube.
+- 10 years contributing to CNCF projects, with [7,500 contributions across 36 projects](https://medya.dev/achievements/#award-cncf-contributor-card). 
+- 7 Years leading and maintaining minikube, led release of 135 Versions of minikube with 18M downloads.
 - Author/maintainer of multiple popular [open-source projects](https://medya.dev/projects/)
 - [Top 4 contributor](https://medya.dev/achievements/#award-kubernetes-top-contributor-2025) to Kubernetes in 2025, with ~9 years at Google in technical lead and managerial roles.
 - Speaker at 13+ international [conferences](https://medya.dev/talks/) and recipient of Google and open-source [awards](https://medya.dev/achievements/)
@@ -40,6 +41,13 @@
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+</p>
+
+<p align="center">
+  <a href="https://github.com/kubernetes/minikube/stargazers"><img src="https://img.shields.io/github/stars/kubernetes/minikube?style=flat-square&amp;label=minikube%20stars" alt="minikube GitHub stars"></a>
+  <a href="https://github.com/kubernetes/minikube/releases/latest"><img src="https://img.shields.io/github/v/release/kubernetes/minikube?style=flat-square&amp;label=minikube%20release" alt="Latest minikube release"></a>
+  <a href="https://github.com/kubernetes/minikube/releases"><img src="https://img.shields.io/github/downloads/kubernetes/minikube/total?style=flat-square&amp;label=minikube%20downloads" alt="minikube GitHub release downloads"></a>
+  <a href="https://github.com/medyagh/gopogh/releases"><img src="https://img.shields.io/github/downloads/medyagh/gopogh/total?style=flat-square&amp;label=gopogh%20downloads" alt="gopogh GitHub release downloads"></a>
 </p>
 
 <p align="center">
