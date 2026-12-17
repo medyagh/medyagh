@@ -41,13 +41,11 @@
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-
 </p>
 
 <p align="center">
   <a href="https://contribcard.cncf.io/medyagh"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcontribcard.cncf.io%2Fdata%2Fmedyagh.json&amp;query=%24.contributions.total&amp;label=CNCF%20contributions&amp;color=326CE5&amp;style=flat-square" alt="CNCF contributions"></a>
   <a href="https://github.com/kubernetes/minikube/stargazers"><img src="https://img.shields.io/github/stars/kubernetes/minikube?style=flat-square&amp;label=minikube%20stars" alt="minikube GitHub stars"></a>
-  <a href="https://github.com/kubernetes/minikube/releases/latest"><img src="https://img.shields.io/github/v/release/kubernetes/minikube?style=flat-square&amp;label=minikube%20release" alt="Latest minikube release"></a>
   <a href="https://github.com/kubernetes/minikube/releases"><img src="https://img.shields.io/github/downloads/kubernetes/minikube/total?style=flat-square&amp;label=minikube%20downloads" alt="minikube GitHub release downloads"></a>
   <a href="https://github.com/medyagh/gopogh/releases"><img src="https://img.shields.io/github/downloads/medyagh/gopogh/total?style=flat-square&amp;label=gopogh%20downloads" alt="gopogh GitHub release downloads"></a>
   <img src="https://komarev.com/ghpvc/?username=medyagh&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat-square" alt="Profile views">
