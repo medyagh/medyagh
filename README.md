@@ -50,6 +50,7 @@
   <a href="https://github.com/kubernetes/minikube/releases/latest"><img src="https://img.shields.io/github/v/release/kubernetes/minikube?style=flat-square&amp;label=minikube%20release" alt="Latest minikube release"></a>
   <a href="https://github.com/kubernetes/minikube/releases"><img src="https://img.shields.io/github/downloads/kubernetes/minikube/total?style=flat-square&amp;label=minikube%20downloads" alt="minikube GitHub release downloads"></a>
   <a href="https://github.com/medyagh/gopogh/releases"><img src="https://img.shields.io/github/downloads/medyagh/gopogh/total?style=flat-square&amp;label=gopogh%20downloads" alt="gopogh GitHub release downloads"></a>
+  <img src="https://komarev.com/ghpvc/?username=medyagh&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat-square" alt="Profile views">
 </p>
 
 <p align="center">
